@@ -8,4 +8,8 @@ return [
     'kavenegar' => [
         'api_key' => 'secret-key',
     ],
+    'farazsms' => [
+        'api_key' => 'secret-key',
+        'line_number' => '50002178584000',
+    ],
 ];
