@@ -20,6 +20,7 @@
         "phpunit/phpunit": "^10.5"
     },
     "scripts": {
+        "test": "phpunit src/tests",
         "pre-update-cmd": [
             "php -r \"if (file_exists('config/ir-sms-local.php')) copy('config/ir-sms-local.php', 'config/ir-sms-local.bak');\""
         ],
